@@ -93,7 +93,9 @@ final class AppCore: NSObject, NSMenuDelegate {
             statusItem = s
         }
         statusItem?.button?.image = MenuBarIcon.image(paused: prefs.isPaused)
-        statusItem?.button?.toolTip = prefs.isPaused ? "Copybook — capturing paused" : "Copybook"
+        // No tooltip: macOS can leave it floating on screen after the menu bar hides. The icon
+        // shows the paused state, and its accessibility description carries the name.
+        statusItem?.button?.toolTip = nil
     }
 
     func menuNeedsUpdate(_ menu: NSMenu) {
