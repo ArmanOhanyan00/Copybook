@@ -1,6 +1,6 @@
 cask "copybook" do
   version "1.0"
-  sha256 "90d14c3f2ab238a79112a041bab7c39ecafabcef88e895bf2de25bfc6d56e99b"
+  sha256 "7eeca1949cc55775c57da59e551883baacbbccd2c5bb807ca7addf73301f8cda"
 
   url "https://github.com/ArmanOhanyan00/Copybook/raw/v#{version}/dist/Copybook.zip"
   name "Copybook"
